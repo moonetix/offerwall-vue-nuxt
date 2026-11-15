@@ -5,13 +5,12 @@
 [![CI](https://github.com/moonetix/offerwall-vue-nuxt/actions/workflows/ci.yml/badge.svg)](https://github.com/moonetix/offerwall-vue-nuxt/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-docs.moonetix.com-004ABB)](https://docs.moonetix.com/offerwall-link)
-[![Get keys](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-offerwall-vue-nuxt)
 [![Nuxt 4.6](https://img.shields.io/badge/nuxt-4.6.3-00DC82)](https://moonetix.com/academy/integrations/vue-nuxt-offerwall)
 [![Node 22](https://img.shields.io/badge/node-22.13%2B-339933)](https://moonetix.com/integrations/website)
 
 Vue never touches a key and never adds a coin. Nitro server routes sign the [Moonetix](https://moonetix.com) offerwall link for the session user and apply every credit and reversal, while the page only renders what the server returns. Moonetix is an affiliate network: your users earn your own currency by completing offers, and you earn per completed offer.
 
-> **Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-vue-nuxt**
+> To run it you need your Moonetix App ID and keys: see [Sign up](#sign-up).
 
 ## What is in it
 
@@ -159,7 +158,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 
 ## Sign up
 
-**Get your App ID and keys at https://moonetix.com/register?from=github-offerwall-vue-nuxt**
+Get your App ID and keys at https://moonetix.com/register?from=github-offerwall-vue-nuxt
 
 Every publisher application is reviewed by hand. Once approved, add your site as an app, choose the currency name and rate, and set the three keys on your server.
 
