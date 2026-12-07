@@ -58,14 +58,14 @@ For production: `npm run build`, then `npm start` (it loads `.env` with `--env-f
 | --- | --- | --- | --- |
 | `MOONETIX_APP_ID` | yes | none | Dashboard, Offerwalls, your offerwall, Integration. |
 | `MOONETIX_LINK_SALT` | yes | none | Same section: the link hash salt. Signs offerwall links. |
-| `MOONETIX_POSTBACK_KEY` | yes | none | Postback page: the postback secret key. Signs postbacks. |
+| `MOONETIX_POSTBACK_KEY` | yes | none | Your offerwall, Postback: the postback secret key. Signs postbacks. |
 | `SESSION_SECRET` | yes | none | 32 or more random characters. Seals the demo session cookie. |
 | `DATABASE_PATH` | no | `./data/app.sqlite` | SQLite file. The folder is created on first use. |
 | `PORT` | no | `3000` | Read by the built Nitro server (`npm start`). |
 
 The Nuxt-style names `NUXT_MOONETIX_APP_ID`, `NUXT_MOONETIX_LINK_SALT` and `NUXT_MOONETIX_POSTBACK_KEY` work too and take precedence. Never put a key under `runtimeConfig.public` or in a `NUXT_PUBLIC_` or `VITE_` variable: those reach the browser.
 
-Postback URL for the Postback page of your dashboard:
+Postback URL for the Postback section of your offerwall:
 
 ```text
 https://yoursite.com/api/moonetix/postback?tx={transaction_id}&user={user_id}&reward={reward}&status={status}&event={event_id}&payout={payout}&offer={offer_name}&hash={hash}
@@ -131,9 +131,9 @@ npx github:moonetix/postback-tester --preset moonetix \
 
 ## Test it with Moonetix
 
-1. Deploy with a Node.js or serverless preset behind https and save the postback URL on the Postback page.
+1. Deploy with a Node.js or serverless preset behind https and save the postback URL in the Postback section of your offerwall.
 2. In Offerwalls, your offerwall, Integration, open Check a link and type user ID `1` into Test a link. Compare it with `/api/offerwall-link` for that user.
-3. Click **Send a test postback** with status 1 and with status 2, from Integration status or the Postback page. Expect 200 and `Test postback: hash OK, nothing credited`. Test transactions start with `test_` and are never credited.
+3. Click **Send a test postback** with status 1 and with status 2, from Integration status or the Postback section of your offerwall. Expect 200 and `Test postback: hash OK, nothing credited`. Test transactions start with `test_` and are never credited.
 4. Reports, Postbacks shows every attempt with your server's status code.
 5. Open the offerwall from a home or mobile connection. VPNs, proxies, Tor and data center networks get a block page.
 
